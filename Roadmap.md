@@ -36,13 +36,15 @@
             - Favorited by user X
             - Favorited by >= X users
             - Cool boolean logic
-        - Hiding images from unregistered users by showing them placeholder images (tag->placeholder map is configurable)
         - Sorting capabilities:
             - Chronologically
             - By tag count (?)
             - By favorite count
             - By comment count
             - By content type (image, youtube, flash)
+        - Paging
+            - Automatic retrieval of next page when scrolled to bottom
+        - Hiding images from unregistered users by showing them placeholder images (tag->placeholder map is configurable)
     - Post removal
     - Adding post to favorites
     - Removing post from favorites
