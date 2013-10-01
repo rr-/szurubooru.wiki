@@ -20,6 +20,7 @@
         - Tags
         - Content type changes UI behaviour (it's senseless to upload file with content type set to youtube)
             - Implementation details - youtube can be stored as files as well, just plaintext containing URL/ID
+        - Image gets unique file name so that it can be hotlinked by registered users, but it's url cannot be guessed by unregistered ones (accessing nsfw post by `/post/30065d2112f85177a20b81d2c4dd08fe.jpg` vs `/post/244.jpg`)
     - Browsing posts
         - Search capabilities:
             - Containing tag X
