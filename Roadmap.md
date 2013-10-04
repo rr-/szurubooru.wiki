@@ -89,7 +89,7 @@
 - ☐ Make SFW/sketchy/NSFW configurable:
     - ☐ let admin decide what to show to registered users and what not
     - ☐ let admin decide what's the default mask for any logged in user
-    - ☐ when user changes SFW/sketchy/NSFW, remember his choice.
+    - ☐ when user changes SFW/sketchy/NSFW, remember his choice next time he logs in.
 
 ## Post removal
 - ☐ Post removal
