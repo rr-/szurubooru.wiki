@@ -1,11 +1,12 @@
 # Registration
-- ☐ Logging in
-- ☐ **Registering**
-    - ☐ **First user becomes superadmin**
-    - ☐ **User name**
-    - ☐ **Password (twice)**
-    - ☐ **Optional e-mail address**
-    - ☐ Sending activation e-mail [configurable, on/off]
+- ☑ Logging in
+- ☑ Logging out
+- ☐ Registering
+    - ☑ First user becomes superadmin
+    - ☑ User name
+    - ☑ Password (twice)
+    - ☑ Optional e-mail address
+    - ☑ Sending activation e-mail [configurable, on/off]
     - ☐ Must-check checkboxes [configurable, on/off +texts in Markdown so we can do "I agree that by registering I will be shown R18 content"]
     - ☐ Registration approval by admin [configurable, on/off]
 - ☐ Editing one's details
@@ -13,7 +14,6 @@
     - ☐ Password
     - ☐ Name [configurable, on/off]
 - ☐ Gravatar support
-- ☐ Logging out
 - ☐ Retrieving lost password through e-mail address
 
 # Shoutbox
