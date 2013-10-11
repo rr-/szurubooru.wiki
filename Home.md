@@ -1,5 +1,3 @@
-# Introduction
-
 Szurubooru is a Danbooru-style board, a gallery where users can upload, browse, tag and comment images, video clips and flash animations.
 
 Szurubooru is powered by chibi, a lightweight PHP framework.
@@ -38,3 +36,7 @@ Szurubooru differs from standard web applications. It has no installation wizard
 ## Configuration
 
 TODO
+
+# Project management
+
+* Closed issues tagged as `core feature` cannot be reopened. Issues related to this feature should be reported separately.
