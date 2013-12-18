@@ -2,6 +2,8 @@ Szurubooru is a Danbooru-style board, a gallery where users can upload, browse, 
 
 Szurubooru is powered by chibi, a lightweight PHP framework.
 
+Its name have its roots in Polish language, has [onomatopeic meaning of scraping or scrubbing](http://sjp.pwn.pl/slownik/2527372/szuru-buru). It is pronounced _shoorubooru_.
+
 # Quick Start Guide
 Szurubooru differs from standard web applications. It has no installation wizard and has uncommon directory structure. Due to this, setting up szurubooru requires some explanation.
 
