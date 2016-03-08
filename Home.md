@@ -1,4 +1,4 @@
-Szurubooru is a Danbooru-style board, a gallery where users can upload, browse, tag and comment images, video clips and flash animations.
+`szurubooru` is a Danbooru-style board, a gallery where users can upload, browse, tag and comment images, video clips and flash animations.
 
 Its name have its roots in Polish language, has [onomatopeic meaning of scraping or scrubbing](http://sjp.pwn.pl/slownik/2527372/szuru-buru). It is pronounced _shoorubooru_.
 
