@@ -4,4 +4,4 @@ Its name have its roots in Polish language, has [onomatopeic meaning of scraping
 
 For installation guide, see [INSTALL.md](https://github.com/rr-/szurubooru/blob/master/INSTALL.md).
 
-Szurubooru is powered by [chibi](https://github.com/rr-/chibi-core), a lightweight PHP framework.
+`szurubooru` is powered by [`chibi`](https://github.com/rr-/chibi-core), a lightweight `PHP` framework.
