@@ -1,7 +1,0 @@
-- comments for tags
-  - when tags are merged, comments are merged too
-- don't display  "none yet" comment box when there are no comments
-- don't display  "none yet" favorite box when there are no favorites
-- ability to replace original picture (admin only)
-- swf minwidth
-- static pages (help, privacy policy, terms of use) customizable from admin
