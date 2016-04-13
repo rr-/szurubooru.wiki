@@ -1,4 +1,4 @@
-# `2.0.0` rewrite roadmap
+# 2.0.0 rewrite roadmap
 
 ## API
 
