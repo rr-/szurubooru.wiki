@@ -70,10 +70,10 @@
 - [ ] 404 page
 - [ ] Users
     - [x] Registration
-    - [ ] Listing
-        - [ ] Endless scroll
+    - [x] Listing
+        - [x] Endless scroll
         - [x] Normal scroll
-        - [ ] Search input
+        - [x] Search input
     - [x] Viewing
         - [x] Name, registered X ago, last seen X ago, rank
         - [x] Avatar
@@ -142,3 +142,7 @@
         - [ ] Resource not found
         - [ ] Deletion
 - [ ] History
+- [ ] Keyboard shortcuts
+    - [x] User list
+    - [ ] Post list
+    - [ ] Post view
