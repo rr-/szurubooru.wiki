@@ -50,7 +50,7 @@
     - [x] Viewing single tag
     - [x] Editing tags
     - [x] Deleting tags
-    - [ ] Exporting `tags.json`
+    - [x] Exporting `tags.json`
     - [ ] Snapshots
     - [ ] Merging tags
     - [ ] Tab siblings
