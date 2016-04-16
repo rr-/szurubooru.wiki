@@ -36,6 +36,7 @@
     - [ ] Deleting posts
     - [ ] Rating posts
     - [ ] Adding and deleting posts to/from favorites
+    - [ ] Snapshots
 - [ ] Comments
     - [ ] Creating comments
     - [ ] Listing comments - all filters from old sources apply
@@ -45,12 +46,13 @@
     - [ ] Rating comments
 - [ ] Tags
     - [x] Creating tags
-    - [ ] Listing tags - all filters from old sources apply
+    - [x] Listing tags - all filters from old sources apply
     - [x] Viewing single tag
     - [x] Editing tags
     - [x] Deleting tags
+    - [ ] Exporting `tags.json`
+    - [ ] Snapshots
     - [ ] Merging tags
-- [ ] History
 
 ## Frontend
 
