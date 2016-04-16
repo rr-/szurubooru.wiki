@@ -46,9 +46,9 @@
 - [ ] Tags
     - [x] Creating tags
     - [ ] Listing tags - all filters from old sources apply
-    - [ ] Viewing single tag
+    - [x] Viewing single tag
     - [x] Editing tags
-    - [ ] Deleting tags
+    - [x] Deleting tags
     - [ ] Merging tags
 - [ ] History
 
