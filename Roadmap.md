@@ -44,10 +44,10 @@
     - [ ] Deleting comments
     - [ ] Rating comments
 - [ ] Tags
-    - [ ] Creating tags
+    - [x] Creating tags
     - [ ] Listing tags - all filters from old sources apply
     - [ ] Viewing single tag
-    - [ ] Editing tags
+    - [x] Editing tags
     - [ ] Deleting tags
     - [ ] Merging tags
 - [ ] History
