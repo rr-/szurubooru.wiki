@@ -1,0 +1,3 @@
+* [Community App on Unraid](https://forums.unraid.net/topic/79126-support-foxxmd-szurubooru/) -- [Unraid](https://unraid.net/) is a linux OS geared for [JBOD](https://en.wikipedia.org/wiki/Non-RAID_drive_architectures#JBOD) NAS/VM/Docker server. Community Apps are basically templates for configuring docker containers that essentially give the Unraid community a way to one-click install apps (docker images). CA templates authored by [FoxxMD](https://github.com/FoxxMD)
+
+* [imgbrd-grabber](https://github.com/Bionus/imgbrd-grabber) -- batch downloader for imageboard/boorus. They have recently [provided a script](https://github.com/Bionus/imgbrd-grabber/blob/develop/docs/_docs/commands/szurubooru.md) for use with szurubooru.
