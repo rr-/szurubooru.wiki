@@ -26,6 +26,8 @@ Current versions of szurubooru should work out-of-box with ARM architectures. Yo
      environment:
 ```
 
+You may also need to use a later version of Postgres (v13). See [#410](https://github.com/rr-/szurubooru/issues/410)
+
 # For release version 2.3 or earlier:
 
 Per [this post](https://github.com/rr-/szurubooru/issues/192#issuecomment-476897156) by [WychWitch](https://github.com/WychWitch)
