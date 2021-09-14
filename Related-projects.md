@@ -3,3 +3,5 @@
 * [imgbrd-grabber](https://github.com/Bionus/imgbrd-grabber) -- batch downloader for imageboard/boorus. They have recently [provided a script](https://github.com/Bionus/imgbrd-grabber/blob/develop/docs/_docs/commands/szurubooru.md) for use with szurubooru.
 
 * [Discord RedBot Cog](https://github.com/robobenklein/unhexium-cogs/tree/master/szurulink) -- Enables interaction with a Szurubooru instance from Discord via a bot. Includes searching, uploading, and auto-posting.
+
+* [Twitter Bot](https://gitlab.com/fsnowdin/szurubot) -- A bot that looks up posts from a Szurubooru instance and post them at regular intervals to Twitter. Authenticate with Twitter via access tokens or OAuth. Example bots: [Yumebot](https://twitter.com/yumebooru), [RPGM Art Bot](https://twitter.com/rpgmbot).
