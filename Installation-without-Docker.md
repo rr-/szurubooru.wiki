@@ -157,8 +157,6 @@ user@host:szuru/server$ source python_modules/bin/activate # enters the sandbox
     - database,
     - the `smtp` section.
 
-Also instead of plain text password in config file - you may use [.pgpass](https://www.postgresql.org/docs/current/libpq-pgpass.html) with chmod 0600.
-
 3. Upgrade the database:
 
     ```console
